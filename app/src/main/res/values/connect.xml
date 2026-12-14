@@ -1,0 +1,4 @@
+<resources>
+    <!-- Set to the HTTPS origin of your FragLab server after registering FACEIT Connect. -->
+    <string name="faceit_gateway" translatable="false"></string>
+</resources>
